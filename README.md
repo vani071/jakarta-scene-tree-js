@@ -2,6 +2,8 @@
 
 An interactive real-time 3D architectural cityscape built with **Three.js**, **React**, **TypeScript**, and **Tailwind CSS**. Centered on Jakarta's **Monas** monument and **Taman Medan Merdeka**, the scene pairs reflective curtain-wall skyscrapers, animated digital billboards, tropical polygon trees, wet-reactive pedestrian pathways, and a continuous 24-hour atmospheric day-night cycle with dynamic weather, screen-space lightning, spatial audio, and an on-demand 300-meter kaiju encounter.
 
+![Jakarta Meridian Skyline Preview](public/assets/aistudio/preview_54f5aa67.png)
+
 ## Features
 
 - **Architectural Skyline & Monas Landmark**: Detailed Monas monument and Taman Medan Merdeka gardens surrounded by road-free dense skyscrapers, mid-rise city blocks, articulated Royal/Coconut Palm, Mango, and Rambutan trees, animated 6-channel skyscraper LED billboards, and multi-type boulevard traffic (city cars, SUVs, metropolitan buses).
