@@ -93,7 +93,7 @@ export function ControlDock({
             className="text-base font-semibold tracking-tight text-slate-50 whitespace-nowrap"
             style={{ fontFamily: 'var(--font-display)' }}
           >
-            Meridian Skyline
+            Jakarta Meridian Skyline
           </h1>
           <span className="text-slate-600" aria-hidden="true">
             ·

@@ -22,7 +22,7 @@ export function LoadingOverlay({ loadState }: LoadingOverlayProps) {
             className="text-lg font-semibold tracking-tight text-slate-100"
             style={{ fontFamily: 'var(--font-display)' }}
           >
-            Meridian Skyline
+            Jakarta Meridian Skyline
           </h2>
           <span className="font-mono text-xs font-medium tabular-nums text-amber-300">
             {pct}%
