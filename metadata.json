@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Skyline",
+  "description": "Interactive 3D architectural skyline with reflective curtain-wall skyscrapers and a continuous 24-hour day-night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
